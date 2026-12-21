@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Explore rings, necklaces, and earrings, thoughtfully made by Aurelia House.">
+  <title>Collections — Aurelia House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Aurelia House home">AURELIA <span>HOUSE</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a class="active" href="collections.html" aria-current="page">Collections</a><a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-note" href="contact.html">FINE JEWELRY · EST. 1987</a>
+  </header>
+
+  <main>
+    <section class="page-hero collection-hero">
+      <p class="eyebrow">THE AURELIA COLLECTION</p>
+      <h1>Pieces with a<br><em>past &amp; a future.</em></h1>
+      <p>Designed with intention. Collected for a lifetime.</p>
+    </section>
+    <section class="collection section-wrap">
+      <div class="collection-toolbar">
+        <p><span id="piece-count">9</span> pieces to discover</p>
+        <div class="filters" role="group" aria-label="Filter jewelry by type">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All pieces</button>
+          <button class="filter-button" type="button" data-filter="rings" aria-pressed="false">Rings</button>
+          <button class="filter-button" type="button" data-filter="necklaces" aria-pressed="false">Necklaces</button>
+          <button class="filter-button" type="button" data-filter="earrings" aria-pressed="false">Earrings</button>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" id="rings" data-category="rings">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="The Sol ring in gold with a round gemstone" loading="lazy"><span class="product-label">BEST LOVED</span></div>
+          <div class="product-details"><div><h2>The Sol Ring</h2><p>18k recycled gold · White sapphire</p></div><span>$680</span></div>
+        </article>
+        <article class="product-card" data-category="rings">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1603561596112-0a132b757442?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Minimal gold band ring with a sculptural profile" loading="lazy"></div>
+          <div class="product-details"><div><h2>The Forma Band</h2><p>14k recycled gold · Satin finish</p></div><span>$420</span></div>
+        </article>
+        <article class="product-card" data-category="rings">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1598560917807-1bae44bd2be8?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Elegant fine gold ring with a bright center stone" loading="lazy"></div>
+          <div class="product-details"><div><h2>The Lumière Ring</h2><p>18k recycled gold · Moissanite</p></div><span>$790</span></div>
+        </article>
+        <article class="product-card" id="necklaces" data-category="necklaces">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Fine gold chain and pendant necklace" loading="lazy"><span class="product-label">EVERYDAY ICON</span></div>
+          <div class="product-details"><div><h2>The Sol Pendant</h2><p>14k recycled gold · 18 inch chain</p></div><span>$510</span></div>
+        </article>
+        <article class="product-card" data-category="necklaces">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Delicate layered gold necklace with a tiny charm" loading="lazy"></div>
+          <div class="product-details"><div><h2>The Keepsake Chain</h2><p>14k recycled gold · Adjustable</p></div><span>$385</span></div>
+        </article>
+        <article class="product-card" data-category="necklaces">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Classic sculptural gold chain necklace" loading="lazy"></div>
+          <div class="product-details"><div><h2>The Heirloom Chain</h2><p>18k recycled gold · 20 inch chain</p></div><span>$620</span></div>
+        </article>
+        <article class="product-card" id="earrings" data-category="earrings">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Pair of delicate gold drop earrings" loading="lazy"></div>
+          <div class="product-details"><div><h2>The Mira Drops</h2><p>14k recycled gold · Sold as a pair</p></div><span>$460</span></div>
+        </article>
+        <article class="product-card" data-category="earrings">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Bold, polished gold hoop earrings" loading="lazy"><span class="product-label">NEW</span></div>
+          <div class="product-details"><div><h2>The Sol Hoops</h2><p>14k recycled gold · Lightweight</p></div><span>$395</span></div>
+        </article>
+        <article class="product-card" data-category="earrings">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1635767798638-3665a7b5dce3?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Minimal gold stud earrings with small stones" loading="lazy"></div>
+          <div class="product-details"><div><h2>The Little Light Studs</h2><p>18k recycled gold · White sapphire</p></div><span>$340</span></div>
+        </article>
+      </div>
+      <p class="craft-note">Thoughtfully made in small batches. Always made to be worn.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="index.html">AURELIA <span>HOUSE</span></a><p>Considered pieces. Collected memories.</p>
+    <div class="footer-links"><a href="collections.html">Collections</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></div><small>© 2025 Aurelia House. Made with intention.</small>
+  </footer>
+</body>
+</html>
